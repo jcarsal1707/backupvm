@@ -44,7 +44,7 @@ Una copia que no se ha restaurado no está probada. Aquí irán los resultados r
 
 ### Versión 1
 
-- [ ] Fase 0: preparación del entorno
+- [x] Fase 0: preparación del entorno
 - [ ] Fase 1: primer backup con Python y restic
 - [ ] Fase 2: laboratorio con Windows Server, cliente y Linux
 - [ ] Fase 3: programador automático y segunda copia
